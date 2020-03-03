@@ -86,9 +86,9 @@ _*Note you will be prompted to add user info after you create a password. Just l
   * **Confirmation of SSH port you're using select yes unless you changed it**
   * **Confirmation of IP address of VPS script detected**
   * **To add swap space if none is detected**
-  * **Zelnode Private Key(this is first value you copied to the text editor)**
-  * **Zelnode Collateral TxID(second value on text editor)**
-  * **Collateral TxID output index(last value on the text editor)**
+  * **Zelnode Private Key**(this is first value you copied to the text editor)
+  * **Zelnode Collateral TxID**(second value on text editor)
+  * **Collateral TxID output index**(last value on the text editor)
   * **Before Zelflux installs it will ask if you want admin privileges and I highly recommend you select Yes**
   * **Your ZelID** _You could find this under Apps in your Zelcore wallet._
   * **Name for tmux session your Zelflux will be running under. Keep it simple e.g zelflux.**
