@@ -79,7 +79,7 @@ _*Note you will be prompted to add user info after you create a password. Just l
 ![Screenshot_5](https://user-images.githubusercontent.com/47246006/75776706-57f53d00-5d09-11ea-8af7-288e58405099.png)
 ##
 **9. Back on your SSH client log back in to your VPS but this time as the user you created. Do not login as root. Once logged in run the following command and install will begin**
-> wget https://raw.githubusercontent.com/dk808/deterministic-zelnode-script/master/install.sh && bash -i install.sh
+> bash -i <(curl -s https://raw.githubusercontent.com/dk808/deterministic-zelnode-script/master/install.sh)
 ##
 **10. Script will prompt you the list below.**
   * **Confirmation of SSH port you're using select yes unless you changed it**
