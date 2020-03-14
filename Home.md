@@ -52,7 +52,7 @@ This guide will be using the install script using Vultr's VPS platform
 **6. Login as root, copy password you got from your VPS provider, and right click and paste. You won't see password being typed out but it's there so hit enter after pasting. Create a user, add user to the sudo group, add snapd(usually installed), install docker with snap, create docker group, add user to the docker group, and reboot. List of commands to do all this.**
   * **adduser USERNAME** _Change USERNAME to name of your choice and replace USERNAME with one you chose in following commands._
   * **adduser USERNAME sudo**
-  * **apt update && apt install snapd -y** _Could skip this if using Ubuntu as it's installed by default_
+  * **apt update && apt install snapd -y**
   * **snap install docker**
   * **groupadd docker**
   * **adduser USERNAME docker**
