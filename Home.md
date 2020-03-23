@@ -1,5 +1,7 @@
 # Deterministic Zelnode and Zelflux Install Guide
-This guide will be using the install script using Vultr's VPS platform
+**_Note: All test runs of this install script have only been done on VPS platforms and most likely will not work on personal home servers. USE AT OWN RISK._**
+
+This guide will be using the install script on Vultr's VPS platform
 ## Requirements
 * Collateral (10K Basic/ 25K Super/ 100K BAMF) [Exchange List](https://www.coingecko.com/en/coins/zelcash#markets)
 * Control wallet and will recommend to use [Zelcore](https://zel.network/project/zelcore/download.html)
