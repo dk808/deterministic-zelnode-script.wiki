@@ -51,18 +51,22 @@ This guide will be using the install script on Vultr's VPS platform
 ![Screenshot_7](https://user-images.githubusercontent.com/47246006/75771777-7e15df80-5cff-11ea-86b7-9d9435fb63bc.png)
 ![Screenshot_8](https://user-images.githubusercontent.com/47246006/75771780-7e15df80-5cff-11ea-9bf9-45c5e472b6d7.png)
 ##
-**6. Login as root, copy password you got from your VPS provider, and right click and paste. You won't see password being typed out but it's there so hit enter after pasting. Create a user, add user to the sudo group, add snapd(usually installed), install docker with snap, create docker group, add user to the docker group, and reboot. List of commands to do all this.**
+**6. Login as root, copy password you got from your VPS provider, and right click and paste. You won't see password being typed out but it's there so hit enter after pasting. Create a user, add user to the sudo group, install docker from their apt repo, add user to the docker group, and reboot. List of commands to do all this.**
   * **adduser USERNAME** _Change USERNAME to name of your choice and replace USERNAME with one you chose in following commands._
   * **adduser USERNAME sudo**
-  * **apt update && apt install snapd -y**
-  * **snap install docker**
-  * **groupadd docker**
+  * **sudo apt-get update**
+  * **sudo apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common -y**
+  * **curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -**
+  * **sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"**
+  * **sudo apt-get update**
+  * **sudo apt-get install docker-ce docker-ce-cli containerd.io -y**
   * **adduser USERNAME docker**
   * **reboot**
 
 _*Note you will be prompted to add user info after you create a password. Just leave them blank and hit enter it is not required._
 
-![Screenshot_14](https://user-images.githubusercontent.com/47246006/75774321-9a684b00-5d04-11ea-94ac-e6c6b63d7abd.png)
+![Screenshot_10](https://user-images.githubusercontent.com/41762330/78404707-d0bf1180-75b3-11ea-9c16-73ae538b379a.png)
+![Screenshot_11](https://user-images.githubusercontent.com/41762330/78403968-49bd6980-75b2-11ea-8b40-a005d90259c5.png)
 ##
 **7. Back to your full node on Zelcore. In the Zelnodes section which is in the bottom right select the Zelnode Wizard to start your Zelnode configuration. You will be prompted to backup keys but since you did it earlier you could just select skip.** 
   * **Select the tier** 
