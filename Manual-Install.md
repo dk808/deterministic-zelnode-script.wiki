@@ -1,4 +1,3 @@
-# WIP/UNDER CONSTRUCTION
 # Deterministic Zelnode and Zelflux Manual Install Guide
 This install guide will be using Ubuntu 18.04 as it is what is recommended by Zel's Team.
 
