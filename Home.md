@@ -94,9 +94,8 @@ _*Note you will be prompted to add user info after you create a password. Just l
   * **Zelnode Private Key**(this is first value you copied to the text editor)
   * **Zelnode Collateral TxID**(second value on text editor)
   * **Collateral TxID output index**(last value on the text editor)
-  * **Before Zelflux installs it will ask if you want admin privileges and I highly recommend you select Yes**
+  * **Ask if you want to bootstrap mongodb db for zelcash and I highly recommend you select Yes**
   * **Your ZelID** _You could find this under Apps in your Zelcore wallet._
-  * **Name for tmux session your Zelflux will be running under. Keep it simple e.g zelflux.**
 
 **_Note: Your ZelID is not your username but the set of values under the QR code as shown in the clip below._**
 
