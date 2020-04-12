@@ -94,16 +94,21 @@ _*Note you will be prompted to add user info after you create a password. Just l
   * **Zelnode Private Key**(this is first value you copied to the text editor)
   * **Zelnode Collateral TxID**(second value on text editor)
   * **Collateral TxID output index**(last value on the text editor)
-  * **Ask if you want to bootstrap mongodb db for zelcash and I highly recommend you select Yes**
+  * **Ask if you want to bootstrap Mongodb db for zelcash and I highly recommend you select Yes**
   * **Your ZelID** _You could find this under Apps in your Zelcore wallet._
 
 **_Note: Your ZelID is not your username but the set of values under the QR code as shown in the clip below._**
 
 ![zelid](https://user-images.githubusercontent.com/41762330/77859200-d506bb80-71bc-11ea-8367-eae48e9b0689.gif)
-## 
-**At the end of the install it will give some tips on a few commands and IPaddress and port for you to enter as your url on Chrome to access Zelflux. Once the refresh loop ends at end of script wait about 5-10 min and enter `zelcash-cli getzelnodestatus` to check status of your Zelnode. You are now a Zelnode op. Any further support please join [Zel's Discord](https://discord.gg/xhdMgwc)**
 
-![Screenshot_6](https://user-images.githubusercontent.com/47246006/75780666-a823cd80-5d10-11ea-855b-ab45e6b1d2c8.png)
+**_Note: If you selected to bootstrap Mongodb it could take awhile during the loop that refreshes every 30 sec. as not only are you waiting for chain to sync but also Mongodb to sync. When refresh loop first starts do not worry if you don't see a block number next to "Mongodb on block" as it takes a few min for Zelflux to start up in the background. Loop will stop on it's own once it's synced._**
+
+![Screenshot_20](https://user-images.githubusercontent.com/41762330/79070078-1a7cbb80-7c88-11ea-92cb-201a35fa8fb6.png)
+![Screenshot_21](https://user-images.githubusercontent.com/41762330/79070080-1a7cbb80-7c88-11ea-9ed3-e1a8b85e2463.png)
+## 
+**At the end of the install it will give some tips on a few commands and IPaddress and port for you to enter as your url on Chrome to access Zelflux. Once the refresh loop ends at end of script start your Zelnode from Zelcore/Zelmate if you haven't already and wait about 5-10 min and enter `zelcash-cli getzelnodestatus` to check status of your Zelnode. You are now a Zelnode op. Any further support please join [Zel's Discord](https://discord.gg/xhdMgwc)**
+
+![Screenshot_24](https://user-images.githubusercontent.com/41762330/79070182-ddfd8f80-7c88-11ea-9d52-72c605d8b5d3.png)
 
 **Any donations are welcomed and appreciated. Thanks.**
 
