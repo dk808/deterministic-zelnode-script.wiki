@@ -105,8 +105,8 @@ _*Note you will be prompted to add user info after you create a password. Just l
 
 ![Screenshot_20](https://user-images.githubusercontent.com/41762330/79070078-1a7cbb80-7c88-11ea-92cb-201a35fa8fb6.png)
 ![Screenshot_21](https://user-images.githubusercontent.com/41762330/79070080-1a7cbb80-7c88-11ea-9ed3-e1a8b85e2463.png)
-## 
-**At the end of the install it will give some tips on a few commands and IPaddress and port for you to enter as your url on Chrome to access Zelflux. Once the refresh loop ends at end of script start your Zelnode from Zelcore/Zelmate if you haven't already and wait about 5-10 min and enter `zelcash-cli getzelnodestatus` to check status of your Zelnode. You are now a Zelnode op. Any further support please join [Zel's Discord](https://discord.gg/xhdMgwc)**
+
+**At the end of the install it will give some tips on a few commands and IPaddress:port for you to enter as your url on Chrome to access Zelflux. Once the refresh loop ends at end of script start your Zelnode from Zelcore/Zelmate if you haven't already and wait about 5-10 min and enter `zelcash-cli getzelnodestatus` to check status of your Zelnode. You are now a Zelnode op. Any further support please join [Zel's Discord](https://discord.gg/xhdMgwc)**
 
 ![Screenshot_24](https://user-images.githubusercontent.com/41762330/79070182-ddfd8f80-7c88-11ea-9d52-72c605d8b5d3.png)
 
