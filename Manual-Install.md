@@ -63,7 +63,7 @@ _**Note: You will be prompted to add user info after you create a password. Just
 _**Note: Change rpcuser, rpcpassword, zelnodeprivkey, zelnodeoutpoint, zelnodeindex, externalip, and bind with your values. Best way to do this is copy this to a text editor such as notepad, replace values, then copy and paste it to the terminal.**_
 
 **Optional Bootstrap to Sync Quick**
-  * **wget https://www.dropbox.com/s/ioxzqainqojenor/zel-bootstrap.zip; unzip zel-bootstrap.zip -d ~/.zelcash; rm zel-bootstrap.zip** 
+  * **wget https://www.dropbox.com/s/kyqe8ji3g1yetfx/zel-bootstrap.zip; unzip zel-bootstrap.zip -d ~/.zelcash; rm zel-bootstrap.zip** 
 
 ![initial2](https://user-images.githubusercontent.com/41762330/78462893-9a54c580-768b-11ea-9999-a502a11bd846.gif)
 
@@ -90,7 +90,7 @@ echo 'deb https://zelcash.github.io/aptrepo/ all main' | sudo tee /etc/apt/sourc
   * **sudo systemctl enable mongod**
   * **curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh | bash**
   * **source ~/.profile**
-  * **nvm install --lts**
+  * **nvm install 12.16.1**
 
 _**Note: Mongodb install is using a package for Ubuntu 18.04 so if you are using a different os go to [Mongodb's doc's](https://docs.mongodb.com/manual/administration/install-on-linux/) and use deb package for your os.**_
 
