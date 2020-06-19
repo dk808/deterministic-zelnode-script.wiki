@@ -114,7 +114,7 @@ _**Note: Mongodb install is using a package for Ubuntu 18.04 so if you are using
 
   * **npm i -g pm2**
   * **pm2 startup systemd -u $(whoami)**
-  * **sudo env PATH=$PATH:/home/$(whoami)/.nvm/versions/node/v12.16.1/bin pm2 startup systemd -u $(whoami) --hp /home/$(whoami) > /dev/null**
+  * **sudo env PATH=$PATH:/home/$(whoami)/.nvm/versions/node/$(node -v)/bin pm2 startup systemd -u $(whoami) --hp /home/$(whoami) > /dev/null**
   * **pm2 start ~/zelflux/start.sh --name zelflux**
   * **pm2 save**
 
